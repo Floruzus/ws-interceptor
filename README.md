@@ -10,5 +10,5 @@ pnpm i
 ## Usage
 
 ```bash
-node . <URL> [port]
+node . <URL> [port:8080]
 ```
